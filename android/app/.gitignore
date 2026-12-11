@@ -1,1 +1,3 @@
 /build
+# Firebase (contiene claves del proyecto, no subir)
+google-services.json
